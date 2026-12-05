@@ -71,7 +71,7 @@ After outreach, record replies in `outcomes.csv` (company, signal type, replied 
 ## First live run: 5 December 2026
 
 - About 620 Hacker News job posts read (December and November threads)
-- **94 companies** ranked; around 20 scored 10 or more
+- **94 companies** ranked; 24 scored 10 or more
 - 60 recent papers saved for research
 - Examples at the top: a company hiring ML engineers in two posts, an agent-browser startup that raised $60M, a testing company that launched a web-app agent
 
